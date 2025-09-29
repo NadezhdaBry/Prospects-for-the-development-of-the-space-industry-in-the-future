@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+  font-family: "Arial", Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  line-height: 1.6;
+  color: #edecec;
+  min-height: 100vh;
+  background-color: #0c0c0e;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  background-color: #0c0c0e;
+  width: 100%;
+  color: #edecec;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+.russo-one-regular {
+  font-family: "Russo One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.cosmos {
+  position: absolute;
+  right: 50px;
+  top: 2;
+  text-transform: uppercase;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #382a94;
+}
+
+h1 {
+  position: relative;
+}
+
+.menu {
+  position: fixed;
+  height: 100%;
+  left: 0;
+  top: 70px; /* Отступ от шапки */
+  bottom: 0;
+  width: 250px;
+  background-color: #131222;
+  overflow-y: auto;
+  padding: 20px 0;
+  border-right: 1px solid #0b0a19;
+  z-index: 999;
+}
+
+.navbar-nav {
+  list-style: none;
+  padding: 0 15px;
+}
+
+.nav-link {
+  display: block;
+  color: #edecec;
+  text-decoration: none;
+  padding: 12px 20px;
+  margin: 8px 0;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  background: #0c0c0e;
+  transform: translateX(10px);
+}
+
+main {
+  margin-left: 250px;
+  padding: 100px 40px 40px;
+  min-height: 100vh;
+  background-image: url(https://avatars.dzeninfra.ru/get-zen_doc/5328841/pub_63c2736640a57d70e71a959c_63c2742982ce2a0bdb8f5fc0/scale_1200);
+  background-size: 100% 100%;
+  background-position: center center;
+  background-repeat: no-repeat;
+  height: 100%;
+  image-rendering: crisp-edges;
+}
+
+.text {
+  margin-left: 25px;
+  min-height: 100vh;
+}
+
+footer {
+  background: #0c0c0e;
+  padding: 20px;
+  text-align: center;
+  margin-left: 250px;
+}
+
+/* Полоса прокрутки */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a192f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3a3845;
+  border-radius: 4px;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .menu {
+    position: static;
+    width: 100%;
+    height: auto;
+    top: 0;
+    border-right: none;
+  }
+
+  main,
+  footer {
+    margin-left: 0;
+  }
+
+  header {
+    position: static;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cosmos {
+    position: static;
+  }
+
+  .navbar-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-link {
+    margin: 5px;
+    padding: 10px 15px;
+  }
+}
